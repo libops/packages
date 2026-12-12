@@ -1,8 +1,8 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
 # Official Go source; no downstream source patches.
 pkgname=go127
-pkgver=1.27.4
-pkgrel=6
+pkgver=1.27.5
+pkgrel=0
 pkgdesc="Go 1.27 toolchain for public-facing services"
 url="https://go.dev/"
 arch="x86_64 aarch64"
@@ -54,4 +54,4 @@ package() {
     ln -s /usr/lib/go/bin/gofmt "$pkgdir/usr/bin/gofmt"
 }
 
-sha512sums="bc5cb8bd8a92293afbb0ea2d949453fede75706ee94147dd163b336913acb4b5cf3c41c861d7f0c1a4a6373856720eb44032bf5916054f0d8fb926657fb5b754  go1.27.4.src.tar.gz"
+sha512sums="01f9ab35cf9860028a5f8528823658c7e4905404719e7714ea7e6978748c9817401c1361d3e025e12cc3f07b3cabdedc1910a5cc4a8adc75b3d578eb92dabace  go1.27.5.src.tar.gz"
