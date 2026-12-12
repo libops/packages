@@ -1,8 +1,8 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
 # Official Go source; no downstream source patches.
 pkgname=go126
-pkgver=1.26.11
-pkgrel=6
+pkgver=1.26.12
+pkgrel=0
 pkgdesc="Go 1.26 toolchain for public-facing services"
 url="https://go.dev/"
 arch="x86_64 aarch64"
@@ -54,4 +54,4 @@ package() {
     ln -s /usr/lib/go/bin/gofmt "$pkgdir/usr/bin/gofmt"
 }
 
-sha512sums="e263b02a1b9af37dcbb9b26bc0d5f8ef6abc1d4eac319b32946c66a6fc77ee7e81d88e67a946eb92103e056e19c95186d77ebaea59d9ebbe7940e6da750db475  go1.26.11.src.tar.gz"
+sha512sums="473d19c1a1bf803e517acfc337cf7bc8ae2bc534a8dd3b7abbc1f1b223d63a6e057321bed207d2a5a905cf16c2ea6f9f87ff10db15b21d1d85812d87246a7e20  go1.26.12.src.tar.gz"
