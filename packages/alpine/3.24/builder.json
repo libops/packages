@@ -1,4 +1,4 @@
 {
   "base": "alpine:3.24.1@sha256:28bd5fe8b56d1bd048e5babf5b10710ebe0bae67db86916198a6eec434943f8b",
-  "image": "ghcr.io/libops/package-builder:alpine3.24@sha256:ddfe144851f88a85b309a768ad20da2936cb5bfd93a66847c34a922848e48978"
+  "image": "ghcr.io/libops/package-builder:alpine3.24@sha256:fa930a78e1cb6fd20cde045c20ea199b30e095de18a6d38e40c0b22f81bf0bea"
 }
