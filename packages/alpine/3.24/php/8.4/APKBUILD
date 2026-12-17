@@ -27,7 +27,7 @@
 
 maintainer="LibOps <libops@users.noreply.github.com>"
 pkgname=php84
-pkgver=8.4.28
+pkgver=8.4.29
 pkgrel=6
 _apiver=20240924
 _suffix=${pkgname#php}
