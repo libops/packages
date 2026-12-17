@@ -26,7 +26,7 @@
 
 maintainer="LibOps <libops@users.noreply.github.com>"
 pkgname=php85
-pkgver=8.5.13
+pkgver=8.5.14
 pkgrel=4
 _apiver=20250925
 _suffix=${pkgname#php}
