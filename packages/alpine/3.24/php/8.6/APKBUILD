@@ -27,7 +27,7 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
 pkgname=php86
 pkgver=8.6.1
-pkgrel=0
+pkgrel=1
 _apiver=20261112
 _suffix=${pkgname#php}
 # Is this package the default (latest) PHP version?
@@ -109,6 +109,7 @@ source="https://www.php.net/distributions/php-$pkgver.tar.xz
 	sharedir.patch
 	$pkgname-fpm-version-suffix.patch
 	phpinfo-avif.patch
+	soap-test-session.patch
 	"
 builddir="$srcdir/php-$pkgver"
 
@@ -662,4 +663,5 @@ d7bf35f424d8383e4bf6372d3ba8fca2ba1d1c435d1aea495a39fe79a5e17b31f96d373a33d77783
 b8747a39c0ea8eac05d063e011f44bb9ab9b418674759c00638fc82333e731c19531065f8b8d4fad465db1bffd194a4e7ba4d48606cf70a1aa1365e9e57b3005  sharedir.patch
 13c2ab1d1f60b3e3f5db70e6d0f61e0685741ab91e6bd6dea696ec89e78f6ca5ee2f677a9b9dd35c255ac28c33b3c0dc997145fa57e5bf05fe2a18a93ed34291  php86-fpm-version-suffix.patch
 6eb4d3272b7030611c0654133d380c01d1cae9faae52e8b5972df2f867d02a7d0b023699cb838594908c25601856ad69adf086fe3927c4d81a36861cdd56fce2  phpinfo-avif.patch
+99e120419e494f2ae821dcfb9b6e9fcd9ce814cb067f2fbc8e98491ce762099f6db6cb7ab15f1ebca56a2334e13945369048c903c618a71a0a38e23d706f5276  soap-test-session.patch
 "
