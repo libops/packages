@@ -113,6 +113,9 @@ func TestUpdaterVerifiesBeforeWriting(t *testing.T) {
 				var body string
 				switch r.URL.Host + r.URL.Path {
 				case "www.php.net/releases/index.php":
+					if r.URL.Query().Get("cache") == "" {
+						t.Fatal("PHP release metadata request must bypass the CDN cache")
+					}
 					body = `{"source":[{"filename":"php-8.4.99.tar.xz","sha256":"` + expected + `"}]}`
 				case "www.php.net/distributions/php-8.4.99.tar.xz.asc":
 					body = string(signature)
