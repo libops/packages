@@ -27,7 +27,7 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
 pkgname=php85
 pkgver=8.5.14
-pkgrel=4
+pkgrel=0
 _apiver=20250925
 _suffix=${pkgname#php}
 # Is this package the default (latest) PHP version?
@@ -648,7 +648,7 @@ _extensions_by_load_order() {
 }
 
 sha512sums="
-00b5d0fc0a60fb071d060c0964fb3a9b833e1703d6c11aa765596f271cae1a9d8838ddc410af340e9bb62d125ff912e48a06ef630fdd15333c99d61ff50b61d5  php-8.5.13.tar.xz
+07c543044334287a29c7c85477422e6a02447eca49bd7852ed270796c6cf347930d95888dc0fa517bc4d24a331e55753b08cb99f802f697f41ef9f3c308a0c41  php-8.5.14.tar.xz
 7e08969f99a3ccaa0b6a9e5b91ce7dc8775978f096cc4eeffe378988fd52b61c78fc230b8e686521a458dabc1741bbf160039fa334cf5548281b5dec9820e1f6  php85-fpm.initd
 be2926ba61d0a7ef99178eb1c02e9e5a6698e9423f51b090f997e6ec056dbf8f87c2cd627dbc96eae86b1442c9c1b2df16ed406295023a29c02470ba284e4c69  php85-fpm.logrotate
 57ef049fd8e659eed6b1e5895b8c8c04356873b80fdc7d2c66a7e750efdb27e8a3cd6c5bfa35ceae75d8f0885f1915611619260154f0ef2e6c60a27b7cc7909e  php85-module.conf
