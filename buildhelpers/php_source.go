@@ -2,6 +2,8 @@ package buildhelpers
 
 import (
 	"encoding/json"
+	"strconv"
+	"time"
 )
 
 func (u Updater) phpSource(p Package, recipe, version string) (source, error) {
@@ -9,7 +11,7 @@ func (u Updater) phpSource(p Package, recipe, version string) (source, error) {
 
 	filename = "php-" + version + ".tar.xz"
 	url = "https://www.php.net/distributions/" + filename
-	data, e := u.fetch("https://www.php.net/releases/index.php?json&version=" + version)
+	data, e := u.fetch("https://www.php.net/releases/index.php?json&version=" + version + "&cache=" + strconv.FormatInt(time.Now().UnixNano(), 10))
 	if e != nil {
 		return source{}, e
 	}
