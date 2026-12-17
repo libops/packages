@@ -27,7 +27,7 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
 pkgname=php86
 pkgver=8.6.1
-pkgrel=5
+pkgrel=0
 _apiver=20261112
 _suffix=${pkgname#php}
 # Is this package the default (latest) PHP version?
@@ -648,7 +648,7 @@ _extensions_by_load_order() {
 }
 
 sha512sums="
-9ac794a7b9c189da3188680af343ea6ca07e34827ab996a78a42ba4eac0b896cb68df730f1edefbcb8ca9772be1bc84335f091ce3a5922f1fad228644765c504  php-8.6.0.tar.xz
+e40e467eed283025a5e945e02c9a33482cf59efe2e42d212118cdd7d3e6763972b8582e087fdb771f05ce3d9ab908331d114308bc759393e9c6f6b7fa90866c4  php-8.6.1.tar.xz
 034fbf43824ddec3cc3c977e8fb28d67eaa83c67bf9873c1cfe5d820e89ba2672ea6593d02f9cc68d022e6aff3008ea09b47ba73540427f9f71fd1b517391880  php86-fpm.initd
 1925fd713c67f5f080cfe0af70a803260d7ed26c128d9f32d2589b242608ba64d3ab676162e519488a3224cf22a8486cb555ad911296e8d7105e5070ee781e36  php86-fpm.logrotate
 cca233734c520869bb911c342b4808cb9108231747d7f71666be408d1898d046a567b35a7f632fac48dfcdd8f346a9274c85b92633976719e0f3f4a785bafc85  php86-module.conf
