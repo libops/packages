@@ -114,7 +114,8 @@ func Renovate(c catalog.Catalog) map[string]any {
 	}
 	defaults := []any{
 		map[string]any{"matchDepNames": []string{"*-source"}, "ignoreUnstable": true, "automerge": false, "automergeType": "pr", "platformAutomerge": true},
-		map[string]any{"matchManagers": []string{"github-actions"}, "postUpgradeTasks": map[string]any{"commands": []string{"make dev-generate"}, "fileFilters": []string{".github/workflows/push.yml", ".github/actionlint.yaml"}, "executionMode": "branch"}},
+		map[string]any{"groupName": "Go module dependencies", "matchManagers": []string{"gomod"}, "matchDepTypes": []string{"require", "indirect"}},
+		map[string]any{"groupName": "GitHub Actions", "matchManagers": []string{"github-actions"}, "postUpgradeTasks": map[string]any{"commands": []string{"make dev-generate"}, "fileFilters": []string{".github/workflows/push.yml", ".github/actionlint.yaml"}, "executionMode": "branch"}},
 	}
 	return map[string]any{"$schema": "https://docs.renovatebot.com/renovate-schema.json", "extends": []string{"config:best-practices", ":rebaseStalePrs"}, "enabledManagers": []string{"custom.regex", "github-actions", "dockerfile", "gomod"}, "ignorePaths": []string{"**/tests/**", ".github/workflows/push.yml"}, "github-actions": map[string]any{"managerFilePatterns": []string{`/^ci/push\.yml\.template$/`}}, "prHourlyLimit": 0, "prConcurrentLimit": 0, "branchConcurrentLimit": 0, "packageRules": append(defaults, rules...), "customManagers": managers}
 }

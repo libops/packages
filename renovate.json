@@ -231,6 +231,17 @@
       "platformAutomerge": true
     },
     {
+      "groupName": "Go module dependencies",
+      "matchDepTypes": [
+        "require",
+        "indirect"
+      ],
+      "matchManagers": [
+        "gomod"
+      ]
+    },
+    {
+      "groupName": "GitHub Actions",
       "matchManagers": [
         "github-actions"
       ],
