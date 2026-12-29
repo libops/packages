@@ -1,5 +1,5 @@
 maintainer="LibOps <libops@users.noreply.github.com>"
-# upstream-tag=7.1.2-38
+# upstream-tag=7.1.2-39
 # Adapted from: https://git.alpinelinux.org/aports/tree/community/imagemagick/APKBUILD
 # Contributor: Nigel Banks <nigel.g.banks@gmail.com>
 # Contributor: Łukasz Jendrysik <scadu@yandex.com>
@@ -7,7 +7,7 @@ maintainer="LibOps <libops@users.noreply.github.com>"
 # Original Alpine maintainer: Natanael Copa <ncopa@alpinelinux.org>
 pkgname=imagemagick
 _pkgname=ImageMagick
-pkgver=7.1.2.38
+pkgver=7.1.2.39
 pkgrel=0
 _pkgver=${pkgver%.*}-${pkgver##*.}
 _abiver=7
@@ -407,5 +407,5 @@ webp() {
 }
 
 sha512sums="
-65a191f1556e15f33f85b16f3a0ec890922bbb7db8ddd32ab91711df4fac7a8926d4d40ac35e799214f2a78ff7b083d990e940723559779d9df10bdcd94e32bb  ImageMagick-7.1.2-38.tar.xz
+f0a2f1336888f7487beec2db7070aefa8338afce176e2133017cd5cb156cdc3e750db71a1d4ea361604dc4d21f14813c2d8643ec8d2e10039fd2b5f09ffdb27f  ImageMagick-7.1.2-39.tar.xz
 "
